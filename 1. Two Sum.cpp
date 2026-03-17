@@ -6,7 +6,7 @@ int main()
 {
     vector<int> nums = {2, 7, 11, 15}; // Example input
     int target = 9;
-
+    
     for (int i = 0; i < nums.size(); i++) // Outer loop for the first number
     {
         for (int j = i + 1; j < nums.size(); j++) // Inner loop for the second number
